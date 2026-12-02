@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabitha Tent Community Outreach | Abuja, Nigeria</title>
+<meta name="description" content="A faith-driven humanitarian initiative in Abuja, Nigeria, serving vulnerable families with dignity, care, and a path toward self-reliance.">
+<meta property="og:title" content="Tabitha Tent Community Outreach">
+<meta property="og:description" content="Reaching out with love. Restoring hope. Transforming lives.">
+<meta property="og:image" content="img/registration.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" as="image" href="img/registration.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#182a6b; --navy-2:#22378a; --navy-deep:#0f1b4a;
+  --gold:#f5a31a; --gold-2:#ffb83d; --gold-soft:#fdf3dc; --cream:#fffbf2;
+  --ink:#1c2340; --muted:#545c7d; --line:#ece4cf;
+  --radius:18px; --shadow:0 12px 34px rgba(15,27,74,.12);
+  --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);line-height:1.15;margin:0 0 .5em;color:var(--navy)}
+h2{font-size:clamp(1.8rem,4vw,2.6rem)}
+h3{font-size:1.25rem}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#a86800;margin-bottom:.8em}
+.lead{font-size:1.15rem;color:var(--muted);max-width:60ch}
+section{padding:90px 0}
+.center{text-align:center}.center .lead{margin-inline:auto}
+.photo{width:100%;height:100%;object-fit:cover}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:1rem;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:#1a1a2e;box-shadow:0 6px 18px rgba(245,163,26,.35)}
+.btn-gold:hover{background:var(--gold-2)}
+.btn-line{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-line:hover{background:rgba(255,255,255,.12)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-2)}
+
+/* banner + nav */
+.banner{background:var(--gold);color:#1a1a2e;font-size:.92rem;font-weight:600;text-align:center;padding:9px 16px}
+.banner a{font-weight:700}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,251,242,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:40px;width:auto}
+.brand b{font-family:var(--serif);font-size:1.2rem;color:var(--navy);line-height:1.05}
+.brand small{display:block;font-family:var(--sans);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.links{display:flex;align-items:center;gap:24px;list-style:none;margin:0;padding:0}
+.links a{text-decoration:none;font-weight:600;font-size:.95rem}
+.links a:not(.btn):hover{color:#a86800}
+.links .btn{padding:10px 22px}
+.menu-btn{display:none;background:none;border:0;padding:8px;cursor:pointer}
+.menu-btn span{display:block;width:24px;height:2.5px;background:var(--navy);margin:5px 0;border-radius:2px}
+@media (max-width:920px){
+  .menu-btn{display:block}
+  .links{position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--cream);border-bottom:1px solid var(--line);padding:8px 22px 20px;display:none}
+  .links.open{display:flex}
+  .links li a:not(.btn){display:block;padding:12px 0;border-bottom:1px solid var(--line)}
+  .links .btn{margin-top:14px;justify-content:center}
+}
+
+/* hero */
+.hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:center;color:#fff;overflow:hidden;padding:80px 0 130px}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 35%;transform:scale(1.04);animation:zoom 18s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,27,74,.95) 0%,rgba(15,27,74,.82) 42%,rgba(15,27,74,.35) 75%,rgba(15,27,74,.2)),linear-gradient(0deg,rgba(15,27,74,.6),transparent 40%)}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.hero-text{max-width:640px}
+.hero h1{color:#fff;font-size:clamp(2.4rem,5.8vw,4.2rem);margin-bottom:.4em}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{font-size:1.18rem;color:#e3e7fb;max-width:52ch}
+.hero .btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.hero-tag{position:absolute;right:22px;bottom:150px;z-index:1;background:rgba(255,255,255,.96);color:var(--ink);border-radius:16px;padding:14px 18px;display:flex;gap:12px;align-items:center;box-shadow:var(--shadow);max-width:290px}
+.hero-tag img{width:52px;height:52px;border-radius:12px;object-fit:cover}
+.hero-tag b{display:block;font-size:.95rem;color:var(--navy)}
+.hero-tag span{font-size:.82rem;color:var(--muted)}
+.hero-wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:80px;z-index:1}
+@media (max-width:920px){.hero{min-height:0;padding:70px 0 120px}.hero-bg::after{background:linear-gradient(0deg,rgba(15,27,74,.95),rgba(15,27,74,.7))}.hero-tag{display:none}}
+
+/* pillars */
+.pillars{margin-top:-70px;position:relative;z-index:2;padding:0}
+.pillars .grid{display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.pillars .grid div{padding:26px 28px;border-right:1px solid var(--line)}
+.pillars .grid div:last-child{border-right:0}
+.pillars b{display:block;font-family:var(--serif);font-size:1.15rem;color:var(--navy)}
+.pillars span{color:var(--muted);font-size:.95rem}
+@media (max-width:760px){.pillars .grid{grid-template-columns:1fr}.pillars .grid div{border-right:0;border-bottom:1px solid var(--line)}}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.collage{position:relative;height:560px}
+.collage figure{margin:0;position:absolute;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.collage .c1{left:0;top:0;width:68%;height:66%}
+.collage .c2{right:0;bottom:0;width:52%;height:62%;border:6px solid var(--cream)}
+.collage .badge{position:absolute;left:6%;bottom:6%;background:var(--navy);color:#fff;border-radius:16px;padding:18px 20px;max-width:230px;box-shadow:var(--shadow);z-index:2}
+.collage .badge b{display:block;font-family:var(--serif);color:var(--gold);font-size:1.1rem}
+.collage .badge span{font-size:.88rem;color:#d4daf5}
+.mv{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.mv div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;border-top:4px solid var(--gold)}
+.mv h3{font-size:1.05rem;margin-bottom:.3em}
+.mv p{font-size:.95rem;color:var(--muted);margin:0}
+@media (max-width:920px){.about .wrap{grid-template-columns:1fr;gap:40px}.collage{height:440px}}
+@media (max-width:520px){.mv{grid-template-columns:1fr}.collage{height:360px}}
+
+/* programs */
+.programs{background:#fff}
+.cards{display:grid;grid-template-columns:repeat(6,1fr);gap:26px;margin-top:46px}
+.card{grid-column:span 2;background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card:nth-child(4){grid-column:2/4}.card:nth-child(5){grid-column:4/6}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card-img{aspect-ratio:4/3;overflow:hidden;position:relative}
+.card-img img{transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-img .tag{position:absolute;left:14px;top:14px;background:var(--gold);color:#1a1a2e;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.card-body{padding:24px 26px 26px;display:flex;flex-direction:column;flex:1}
+.card p{color:var(--muted);flex:1}
+.card .more{font-weight:700;color:var(--navy);text-decoration:none;margin-top:6px}
+.card .more:hover{color:#a86800}
+@media (max-width:920px){.cards{grid-template-columns:1fr 1fr}.card,.card:nth-child(4){grid-column:auto}.card:nth-child(5){grid-column:1/-1}.card:nth-child(5) .card-img{aspect-ratio:16/8}}
+@media (max-width:600px){.cards{grid-template-columns:1fr}.card:nth-child(5) .card-img{aspect-ratio:4/3}}
+
+/* story band */
+.story{padding:0;background:var(--navy-deep);color:#fff}
+.story .inner{display:grid;grid-template-columns:1fr 1fr;min-height:520px}
+.story .pic{position:relative;overflow:hidden}
+.story .text{padding:80px 60px;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(circle at 90% 10%,rgba(245,163,26,.25),transparent 50%),var(--navy)}
+.story blockquote{margin:0;font-family:var(--serif);font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.3}
+.story blockquote::before{content:"\201C";display:block;font-size:5rem;line-height:.6;color:var(--gold);margin-bottom:10px}
+.story cite{display:block;margin-top:22px;color:var(--gold);font-style:normal;font-weight:600}
+.story p{color:#cfd5f2;margin-top:16px;max-width:46ch}
+@media (max-width:860px){.story .inner{grid-template-columns:1fr}.story .pic{height:380px}.story .text{padding:50px 26px}}
+
+/* how */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:46px;counter-reset:s}
+.step{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 4px 16px rgba(15,27,74,.06)}
+.step .pic{aspect-ratio:1/1;position:relative}
+.step .pic::after{counter-increment:s;content:counter(s);position:absolute;left:14px;bottom:-22px;width:48px;height:48px;border-radius:50%;background:var(--gold);color:#1a1a2e;font-weight:700;font-size:1.2rem;display:grid;place-items:center;border:4px solid #fff}
+.step .body{padding:34px 22px 24px}
+.step p{color:var(--muted);margin:0;font-size:.95rem}
+@media (max-width:920px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.steps{grid-template-columns:1fr}.step .pic{aspect-ratio:16/10}}
+
+/* serve */
+.serve{background:var(--gold-soft)}
+.serve-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px}
+.tile{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:3/4;color:#fff}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,27,74,.92),rgba(15,27,74,.1) 60%)}
+.tile div{position:absolute;left:20px;right:20px;bottom:18px;z-index:1}
+.tile b{display:block;font-family:var(--serif);font-size:1.3rem}
+.tile span{font-size:.92rem;color:#dfe4fa}
+.note{display:inline-flex;gap:10px;align-items:center;background:var(--navy);color:#fff;border-radius:999px;padding:10px 20px;font-weight:600;font-size:.95rem;margin-top:34px}
+@media (max-width:920px){.serve-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:440px){.tile{aspect-ratio:4/3}.serve-grid{grid-template-columns:1fr}}
+
+/* gallery */
+.gallery-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.gallery{columns:3 300px;column-gap:18px;margin-top:40px}
+.gallery button{display:block;width:100%;margin:0 0 18px;padding:0;border:0;background:none;cursor:zoom-in;border-radius:14px;overflow:hidden;position:relative;break-inside:avoid}
+.gallery img{width:100%;height:auto;transition:transform .5s,filter .3s}
+.gallery button:hover img{transform:scale(1.04);filter:brightness(.85)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;background:linear-gradient(0deg,rgba(15,27,74,.85),transparent);color:#fff;font-size:.88rem;text-align:left;opacity:0;transition:opacity .3s}
+.gallery button:hover figcaption,.gallery button:focus-visible figcaption{opacity:1}
+@media (hover:none){.gallery figcaption{opacity:1}}
+@media (max-width:600px){.gallery{columns:2;column-gap:10px}.gallery button{margin-bottom:10px;border-radius:10px}.gallery figcaption{font-size:.75rem;padding:20px 8px 7px}}
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(8,13,38,.94);display:none;align-items:center;justify-content:center;padding:20px}
+.lightbox.open{display:flex}
+.lightbox figure{margin:0;max-width:1100px;width:100%;text-align:center}
+.lightbox img{max-height:80vh;width:auto;margin:0 auto;border-radius:12px}
+.lightbox figcaption{color:#dfe4fa;margin-top:14px}
+.lb-btn{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;width:50px;height:50px;border-radius:50%;font-size:1.6rem;cursor:pointer;display:grid;place-items:center}
+.lb-btn:hover{background:var(--gold);color:#1a1a2e}
+.lb-close{top:18px;right:18px}.lb-prev{left:18px;top:50%;transform:translateY(-50%)}.lb-next{right:18px;top:50%;transform:translateY(-50%)}
+
+/* give */
+.give{position:relative;color:#fff;overflow:hidden}
+.give-bg{position:absolute;inset:0}
+.give-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(15,27,74,.97),rgba(24,42,107,.9))}
+.give .wrap{position:relative;z-index:1}
+.give h2{color:#fff}
+.give .lead{color:#cbd2f2}
+.give-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:50px;align-items:start}
+.bank{background:#fff;color:var(--ink);border-radius:22px;padding:30px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.bank-head{display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:8px}
+.bank-head b{font-family:var(--serif);font-size:1.3rem;color:var(--navy)}
+.bank-head small{color:var(--muted)}
+.acct{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0;border-bottom:1px dashed var(--line)}
+.acct:last-of-type{border-bottom:0}
+.cur{display:flex;align-items:center;gap:12px}
+.cur i{font-style:normal;width:42px;height:42px;border-radius:12px;background:var(--gold-soft);color:#9a5d00;font-weight:700;display:grid;place-items:center;font-size:1.1rem;flex:none}
+.cur small{display:block;color:var(--muted);font-size:.82rem}
+.cur b{font-size:1.25rem;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.copy{background:var(--navy);color:#fff;border:0;border-radius:10px;padding:9px 14px;font:600 .85rem var(--sans);cursor:pointer;min-width:74px}
+.copy.done{background:#1f8a4c}
+.bank-foot{font-size:.85rem;color:var(--muted);margin:14px 0 0}
+.gift-ideas{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+.gift{border-radius:14px;overflow:hidden;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
+.gift .pic{aspect-ratio:4/3}
+.gift div:not(.pic){padding:10px 12px;font-size:.88rem;color:#dfe4fa}
+.gift b{display:block;color:#fff;font-size:.95rem}
+@media (max-width:920px){.give-grid{grid-template-columns:1fr}}
+@media (max-width:480px){.gift-ideas{grid-template-columns:1fr}.gift{display:grid;grid-template-columns:110px 1fr}.gift .pic{aspect-ratio:auto;height:84px}.cur b{font-size:1.05rem}}
+
+/* values */
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+.value{background:#fff;border-radius:var(--radius);padding:30px;border-top:5px solid var(--gold);box-shadow:0 4px 14px rgba(15,27,74,.05)}
+.value .num{font-family:var(--serif);font-size:2.4rem;color:var(--gold);line-height:1}
+.value p{color:var(--muted);margin:0}
+@media (max-width:760px){.values{grid-template-columns:1fr}}
+
+/* cta */
+.cta{padding:0 0 90px}
+.cta-box{position:relative;border-radius:28px;overflow:hidden;color:#fff;padding:70px 56px;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+.cta-bg{position:absolute;inset:0}
+.cta-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,27,74,.94),rgba(15,27,74,.65))}
+.cta-box > *:not(.cta-bg){position:relative;z-index:1}
+.cta-box h2{color:#fff}
+.cta-box p{color:#dfe4fa;margin:0;font-size:1.08rem}
+.cta-box .btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end}
+@media (max-width:880px){.cta-box{grid-template-columns:1fr;padding:44px 28px}.cta-box .btns{justify-content:flex-start}}
+
+/* footer */
+footer{background:var(--navy-deep);color:#c9d0f0;padding:70px 0 30px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer h3{color:#fff;font-size:1.05rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--gold)}
+.foot-brand img{height:64px;background:#fff;border-radius:10px;padding:6px;margin-bottom:16px}
+.verse{border-top:1px solid rgba(255,255,255,.12);margin-top:50px;padding-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.9rem}
+.verse em{font-family:var(--serif);color:var(--gold)}
+@media (max-width:760px){.foot{grid-template-columns:1fr}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.hero-bg img{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="banner">🎁 The annual December Tabitha Tent outreach is here. <a href="#give">Give clothing, food, essentials, or funds →</a></div>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="mark.jpg" alt=""><b>Tabitha Tent<small>Community Outreach</small></b></a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
+    <ul class="links" id="links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#programs">What we do</a></li>
+      <li><a href="#serve">Who we serve</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Get involved</a></li>
+      <li><a class="btn btn-gold" href="#give">Donate</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-bg"><img src="img/registration.jpg" alt="Families gathered under tents as volunteers register them at a Tabitha Tent outreach"></div>
+  <div class="wrap">
+    <div class="hero-text">
+      <span class="eyebrow" style="color:var(--gold)">Faith in action · Abuja, Nigeria</span>
+      <h1>Reaching out with love. <em>Restoring hope.</em> Transforming lives.</h1>
+      <p>Tabitha Tent Community Outreach serves vulnerable families with dignity and care, meeting today's needs and building a path toward self-reliance.</p>
+      <div class="btns">
+        <a class="btn btn-gold" href="#give">Give today</a>
+        <a class="btn btn-line" href="#contact">Volunteer or partner</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-tag"><img src="img/mother-newborn.jpg" alt=""><div><b>Help is open to everyone</b><span>Regardless of religion, background, or affiliation.</span></div></div>
+  <svg class="hero-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C360,90 900,-10 1440,40 L1440,81 L0,81Z" fill="#fffbf2"/></svg>
+</header>
+
+<section class="pillars" aria-label="Our approach">
+  <div class="wrap">
+    <div class="grid">
+      <div><b>Meet immediate needs</b><span>Clothing, shoes, food, and household essentials, given with dignity.</span></div>
+      <div><b>Build relationships</b><span>We get to know each family, so help doesn't end after one day.</span></div>
+      <div><b>Create pathways</b><span>Skills, education, and health support for lasting change.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Who we are</span>
+      <h2>Born from a December tradition of giving</h2>
+      <p class="lead">Tabitha Tent grew out of an annual December outreach led by Pastor Chinedu Theodore Ezekwesili. Each year, donated clothing, shoes, and household essentials are sorted, packaged, and given to individuals and families in need.</p>
+      <p>Our name comes from Tabitha, also called Dorcas, in Acts 9:36, a woman “full of good works and alms deeds.” Like her, we believe faith is best shown through practical love.</p>
+      <div class="mv">
+        <div><h3>Our mission</h3><p>To express the love of Christ through compassion that meets immediate needs, restores dignity, builds capacity, and creates pathways to self-reliance.</p></div>
+        <div><h3>Our vision</h3><p>To be a widely recognized, faith-driven platform for humanitarian support and empowerment, and a model of compassion carried to communities and nations.</p></div>
+      </div>
+    </div>
+    <div class="collage reveal">
+      <figure class="c1"><img class="photo" src="img/sorting-shoes.jpg" alt="Volunteers sorting donated shoes" loading="lazy"></figure>
+      <figure class="c2"><img class="photo" src="img/packing-food.jpg" alt="Volunteers packing food items under a tent" loading="lazy"></figure>
+      <div class="badge"><b>Powered by volunteers</b><span>Every gift is sorted and packed by hand.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="programs" id="programs">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow">What we do</span>
+      <h2>Practical love, in five ways</h2>
+      <p class="lead">From one day of giving to a lasting relationship, our work meets people where they are.</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="card-img"><img class="photo" src="img/clothes-distribution.jpg" alt="Donated clothing laid out for distribution" loading="lazy"><span class="tag">Relief</span></div>
+        <div class="card-body"><h3>Humanitarian distribution</h3><p>Dignified giving of clothing, shoes, food items, and household essentials to people in need.</p><a class="more" href="#give">Support this →</a></div>
+      </article>
+      <article class="card reveal">
+        <div class="card-img"><img class="photo" src="img/registration.jpg" alt="Volunteers registering families at a table" loading="lazy"><span class="tag">Relationship</span></div>
+        <div class="card-body"><h3>Beneficiary engagement</h3><p>We register the people we serve and learn their needs, so help becomes a relationship, not a one-time handout.</p><a class="more" href="#give">Support this →</a></div>
+      </article>
+      <article class="card reveal">
+        <div class="card-img"><img class="photo" src="img/computer-training.jpg" alt="Two women learning on laptops" loading="lazy"><span class="tag">Skills</span></div>
+        <div class="card-body"><h3>Empowerment</h3><p>Skills training, digital and financial literacy, and livelihood support for selected beneficiaries.</p><a class="more" href="#give">Support this →</a></div>
+      </article>
+      <article class="card reveal">
+        <div class="card-img"><img class="photo" src="img/street-line.jpg" alt="Community members lined up at a roadside outreach" loading="lazy"><span class="tag">Community</span></div>
+        <div class="card-body"><h3>Community impact</h3><p>Reaching people where they are, with practical support such as solar lighting and access to clean water.</p><a class="more" href="#give">Support this →</a></div>
+      </article>
+      <article class="card reveal">
+        <div class="card-img"><img class="photo" src="img/mother-newborn.jpg" alt="A young mother holding her newborn baby" loading="lazy"><span class="tag">Health</span></div>
+        <div class="card-body"><h3>Education and health</h3><p>Helping vulnerable children stay in school, and supporting maternal health and basic medical needs.</p><a class="more" href="#give">Support this →</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="story" aria-label="Dignity in service">
+  <div class="inner">
+    <div class="pic"><img class="photo" src="img/elder.jpg" alt="An elderly woman seated at an outreach" loading="lazy"></div>
+    <div class="text reveal">
+      <blockquote>Every person who comes to the tent is seen, welcomed, and treated with respect.</blockquote>
+      <cite>Dignity in service</cite>
+      <p>We serve the elderly, mothers, children, and young people, and we treat each of them as a neighbour, not a number.</p>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">How your gift travels</span>
+      <h2>From your hands to a family's home</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="pic"><img class="photo" src="img/food-packs.jpg" alt="Bags of rice and food items ready to be packed" loading="lazy"></div><div class="body"><h3>You give</h3><p>Clothing, shoes, food, household items, funds, time, or skills.</p></div></div>
+      <div class="step reveal"><div class="pic"><img class="photo" src="img/clothes-and-packs.jpg" alt="Clothing on racks and packs arranged on tables" loading="lazy"></div><div class="body"><h3>We sort and package</h3><p>Volunteers sort every donation and pack it with care.</p></div></div>
+      <div class="step reveal"><div class="pic"><img class="photo" src="img/gifts-officers.jpg" alt="A volunteer handing gift bags to people seated on a bench" loading="lazy"></div><div class="body"><h3>Families receive</h3><p>Gifts are given with dignity, at our outreaches and on the streets.</p></div></div>
+      <div class="step reveal"><div class="pic"><img class="photo" src="img/repair-training.jpg" alt="Young people learning electronics repair" loading="lazy"></div><div class="body"><h3>We walk alongside</h3><p>We follow up with training, school support, and health care.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="serve" id="serve">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow">Who we serve</span>
+      <h2>Open arms, open to all</h2>
+      <p class="lead">We focus on the people most often left behind, and our help is open to everyone, regardless of religion, background, or affiliation.</p>
+    </div>
+    <div class="serve-grid">
+      <div class="tile reveal"><img class="photo" src="img/selfie-community.jpg" alt="Women and children at a community outreach" loading="lazy"><div><b>Families</b><span>Vulnerable families and individuals</span></div></div>
+      <div class="tile reveal"><img class="photo" src="img/health-waiting.jpg" alt="Women waiting at a health table" loading="lazy" style="object-position:70% center"><div><b>Women</b><span>Especially expectant mothers</span></div></div>
+      <div class="tile reveal"><img class="photo" src="img/computer-training.jpg" alt="Young women in computer training" loading="lazy"><div><b>Youth</b><span>Young people seeking work and skills</span></div></div>
+      <div class="tile reveal"><img class="photo" src="img/children-welcome.jpg" alt="Children lined up to be welcomed" loading="lazy" style="object-position:72% center"><div><b>Children</b><span>In underserved communities</span></div></div>
+    </div>
+    <div class="center"><span class="note">♥ No one is turned away</span></div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="gallery-head reveal">
+      <div><span class="eyebrow">Gallery</span><h2>Moments from our outreaches</h2></div>
+      <p class="lead" style="max-width:42ch;margin:0">Real people, real days of giving. Tap any photo to see it larger.</p>
+    </div>
+    <div class="gallery" id="gal">
+      <button><img src="img/holding-baby.jpg" alt="A volunteer holding a baby at an outreach" loading="lazy" width="1080" height="810"><figcaption>Holding the next generation</figcaption></button>
+      <button><img src="img/packing-food.jpg" alt="Volunteers packing food items under a tent" loading="lazy" width="810" height="1080"><figcaption>Packing food for families</figcaption></button>
+      <button><img src="img/temperature-check.jpg" alt="A volunteer checking temperatures at a health outreach" loading="lazy" width="1080" height="810"><figcaption>Basic health checks</figcaption></button>
+      <button><img src="img/children-welcome.jpg" alt="Children lined up and welcomed by a volunteer" loading="lazy" width="1080" height="608"><figcaption>Welcoming the children</figcaption></button>
+      <button><img src="img/yams.jpg" alt="A large pile of yams ready for distribution" loading="lazy" width="1080" height="810"><figcaption>Yams ready for distribution</figcaption></button>
+      <button><img src="img/food-packs.jpg" alt="Bags of rice and food items" loading="lazy" width="810" height="1080"><figcaption>Food packs for the season</figcaption></button>
+      <button><img src="img/street-giving.jpg" alt="A gift bag being handed out on the street" loading="lazy" width="1080" height="810"><figcaption>Giving on the streets</figcaption></button>
+      <button><img src="img/selfie-community.jpg" alt="Women and children at a community outreach" loading="lazy" width="1080" height="810"><figcaption>Joy in the community</figcaption></button>
+      <button><img src="img/health-waiting.jpg" alt="Women waiting at a medical table" loading="lazy" width="1080" height="810"><figcaption>Waiting for care</figcaption></button>
+      <button><img src="img/repair-training.jpg" alt="Young people learning electronics repair" loading="lazy" width="1080" height="810"><figcaption>Learning a trade</figcaption></button>
+      <button><img src="img/clothes-and-packs.jpg" alt="Clothes on racks and packs on tables" loading="lazy" width="1080" height="810"><figcaption>Ready for outreach day</figcaption></button>
+      <button><img src="img/sorting-shoes.jpg" alt="Volunteers sorting shoes" loading="lazy" width="1080" height="810"><figcaption>Volunteers sorting shoes</figcaption></button>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb-btn lb-close" aria-label="Close">×</button>
+  <button class="lb-btn lb-prev" aria-label="Previous photo">‹</button>
+  <figure><img src="" alt=""><figcaption></figcaption></figure>
+  <button class="lb-btn lb-next" aria-label="Next photo">›</button>
+</div>
+
+<section class="give" id="give">
+  <div class="give-bg"><img class="photo" src="img/clothes-distribution.jpg" alt="" loading="lazy"></div>
+  <div class="wrap give-grid">
+    <div class="reveal">
+      <span class="eyebrow" style="color:var(--gold)">Give</span>
+      <h2>Your gift becomes someone's fresh start</h2>
+      <p class="lead">Give directly to our Ecobank accounts in the currency that suits you. Every naira, dollar, euro, and pound is stewarded with care.</p>
+      <div class="gift-ideas">
+        <div class="gift"><div class="pic"><img class="photo" src="img/food-packs.jpg" alt="" loading="lazy"></div><div><b>Food</b>Feed a family this season</div></div>
+        <div class="gift"><div class="pic"><img class="photo" src="img/clothes-distribution.jpg" alt="" loading="lazy"></div><div><b>Clothing</b>Clothes and shoes for all ages</div></div>
+        <div class="gift"><div class="pic"><img class="photo" src="img/computer-training.jpg" alt="" loading="lazy"></div><div><b>Skills</b>Training for a better future</div></div>
+      </div>
+      <p style="color:#cbd2f2;margin-top:22px;font-size:.95rem">Want to give items instead? <a href="mailto:tabithatentco@gmail.com?subject=Donating%20items" style="color:var(--gold);font-weight:600">Email us to arrange drop-off.</a></p>
+    </div>
+    <div class="bank reveal">
+      <div class="bank-head"><b>Ecobank</b><small>Tabitha Tent Community Outreach</small></div>
+      <div class="acct"><div class="cur"><i>₦</i><div><small>Naira (NGN)</small><b>5070023097</b></div></div><button class="copy" data-copy="5070023097">Copy</button></div>
+      <div class="acct"><div class="cur"><i>$</i><div><small>US Dollar (USD)</small><b>5070023107</b></div></div><button class="copy" data-copy="5070023107">Copy</button></div>
+      <div class="acct"><div class="cur"><i>€</i><div><small>Euro (EUR)</small><b>5070023169</b></div></div><button class="copy" data-copy="5070023169">Copy</button></div>
+      <div class="acct"><div class="cur"><i>£</i><div><small>Pounds (GBP)</small><b>50700023183</b></div></div><button class="copy" data-copy="50700023183">Copy</button></div>
+      <p class="bank-foot">Please add “Tabitha Tent” as your transfer reference. Sending from abroad? Email us for SWIFT details and a receipt.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow">What guides us</span>
+      <h2>Our values</h2>
+    </div>
+    <div class="values">
+      <div class="value reveal"><div class="num">01</div><h3>Dignity in service</h3><p>Every person is treated with respect.</p></div>
+      <div class="value reveal"><div class="num">02</div><h3>Accountability in process</h3><p>We steward every gift with care.</p></div>
+      <div class="value reveal"><div class="num">03</div><h3>Sustainability in impact</h3><p>We aim for lasting change, not just temporary relief.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="wrap">
+    <div class="cta-box reveal">
+      <div class="cta-bg"><img class="photo" src="img/sorting-shoes.jpg" alt="" loading="lazy"></div>
+      <div>
+        <h2>Get involved</h2>
+        <p>Every gift of clothing, funds, time, or skill helps someone move from need to hope. Reach out to donate, volunteer, or partner with us.</p>
+      </div>
+      <div class="btns">
+        <a class="btn btn-gold" href="mailto:tabithatentco@gmail.com?subject=I%20want%20to%20get%20involved">Email us</a>
+        <a class="btn btn-line" href="https://instagram.com/tabitha_tent" target="_blank" rel="noopener">Follow on Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-brand">
+        <img src="logo.jpg" alt="Tabitha Tent">
+        <p>A faith-driven humanitarian initiative serving vulnerable families in Abuja, Nigeria, with dignity, care, and hope.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul><li><a href="#about">About us</a></li><li><a href="#programs">What we do</a></li><li><a href="#serve">Who we serve</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#give">Give</a></li></ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li>Abuja, Nigeria</li>
+          <li><a href="tel:+234501166041">+234 501 166 041</a></li>
+          <li><a href="mailto:tabithatentco@gmail.com">tabithatentco@gmail.com</a></li>
+          <li><a href="https://instagram.com/tabitha_tent" target="_blank" rel="noopener">Instagram: @tabitha_tent</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="verse">
+      <em>“I was a stranger and you welcomed me…” Matthew 25:35</em>
+      <span>© <span id="yr">2026</span> Tabitha Tent Community Outreach</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// mobile menu
+const btn=document.querySelector('.menu-btn'),links=document.getElementById('links');
+btn.addEventListener('click',()=>{const o=links.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');btn.setAttribute('aria-expanded',false)}));
+// copy account numbers
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(b.dataset.copy)}catch(e){const t=document.createElement('textarea');t.value=b.dataset.copy;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove()}
+  b.textContent='Copied ✓';b.classList.add('done');setTimeout(()=>{b.textContent='Copy';b.classList.remove('done')},1800);
+}));
+// gallery lightbox
+const items=[...document.querySelectorAll('#gal button')],lb=document.getElementById('lb'),lbImg=lb.querySelector('img'),lbCap=lb.querySelector('figcaption');
+let cur=0,last=null;
+function show(i){cur=(i+items.length)%items.length;const im=items[cur].querySelector('img');lbImg.src=im.src;lbImg.alt=im.alt;lbCap.textContent=items[cur].querySelector('figcaption').textContent}
+items.forEach((b,i)=>b.addEventListener('click',()=>{last=b;show(i);lb.classList.add('open');document.body.style.overflow='hidden';lb.querySelector('.lb-close').focus()}));
+function close(){lb.classList.remove('open');document.body.style.overflow='';last&&last.focus()}
+lb.querySelector('.lb-close').onclick=close;
+lb.querySelector('.lb-prev').onclick=()=>show(cur-1);
+lb.querySelector('.lb-next').onclick=()=>show(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+// swipe on phones
+let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
+lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)show(cur+(d<0?1:-1))});
+// reveal on scroll
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1}):null;
+document.querySelectorAll('.reveal').forEach(el=>io?io.observe(el):el.classList.add('in'));
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
